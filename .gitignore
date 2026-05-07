@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.npy
+*.pth
+*.ckpt
+*.log
+logs/
+heatmaps/
+figures/*.png
+.DS_Store
+*.zip
+*.csv
