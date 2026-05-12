@@ -23,7 +23,7 @@ class PneumoniaDataset(Dataset):
         row = self.metadata.iloc[idx]
         img_id = row['patientId']
         label = int(row['Target'])
-        img_path = os.path.join(self.image_dir, f"{img_id}.png")
+        img_path = os.path.join(self.image_dir, "Images", f"{img_id}.png")
         
         # Load image (grayscale or RGB – this dataset is grayscale but saved as RGB)
         image = cv2.imread(img_path, cv2.IMREAD_GRAYSCALE)
