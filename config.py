@@ -7,7 +7,7 @@ BATCH_SIZE = 32
 NUM_WORKERS = 4
 
 # Training
-EPOCHS = 50
+EPOCHS = 15
 LEARNING_RATE = 1e-4
 PATIENCE = 10  # early stopping
 WEIGHT_DECAY = 1e-5
